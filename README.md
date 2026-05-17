@@ -39,8 +39,9 @@ or:
 .venv/bin/python privypdf_redactor.py --gui
 ```
 
-If your Python does not include Tkinter, PrivyPDF automatically starts a local
-browser app instead and prints a `http://127.0.0.1:...` link.
+The desktop command starts a local app in your browser and prints a
+`http://127.0.0.1:...` link. It runs locally on your machine; attached PDFs are
+processed in a local temporary workspace.
 
 Typical workflow:
 

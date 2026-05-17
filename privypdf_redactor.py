@@ -1785,7 +1785,7 @@ def main() -> int:
     args = parser.parse_args()
 
     if args.gui:
-        return run_gui()
+        return run_web_gui()
 
     create_default_folders()
     write_default_config(args.config)
