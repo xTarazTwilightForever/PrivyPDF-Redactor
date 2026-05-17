@@ -1,0 +1,86 @@
+{
+  "categories": {
+    "name": {
+      "title": "Names",
+      "enabled_by_default": true,
+      "validator": "name",
+      "labels": [
+        "electronic signature",
+        "family name",
+        "first name",
+        "full name",
+        "given name",
+        "last name",
+        "middle name",
+        "name",
+        "participant name",
+        "second name",
+        "signature",
+        "surname",
+        "your name"
+      ]
+    },
+    "email": {
+      "title": "Email addresses",
+      "enabled_by_default": true,
+      "validator": "email",
+      "regex": "(?i)\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b",
+      "labels": [
+        "e-mail",
+        "email",
+        "email address",
+        "mail",
+        "your email"
+      ]
+    },
+    "phone": {
+      "title": "Phone numbers",
+      "enabled_by_default": false,
+      "validator": "phone",
+      "regex": "(?<!\\d)(?:\\+?\\d[\\d\\s().-]{7,}\\d)(?!\\d)",
+      "labels": [
+        "contact number",
+        "mobile",
+        "phone",
+        "phone number",
+        "telephone"
+      ]
+    },
+    "age": {
+      "title": "Age",
+      "enabled_by_default": false,
+      "validator": "age",
+      "regex": "\\b(?:[1-9][0-9]?|1[01][0-9]|120)\\b",
+      "labels": [
+        "age",
+        "what is your age",
+        "what's your age"
+      ]
+    },
+    "address": {
+      "title": "Addresses",
+      "enabled_by_default": false,
+      "validator": "free_text",
+      "labels": [
+        "address",
+        "city",
+        "postal code",
+        "state",
+        "street address",
+        "zip",
+        "zip code"
+      ]
+    },
+    "demographics": {
+      "title": "Demographic answers",
+      "enabled_by_default": false,
+      "validator": "free_text",
+      "labels": [
+        "are you hispanic or latino",
+        "are you legally blind or visually impaired",
+        "gender",
+        "what is your racial category"
+      ]
+    }
+  }
+}
