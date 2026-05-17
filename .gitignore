@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+input/
+output/
+.privypdf_web/
